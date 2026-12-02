@@ -1,0 +1,1947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Muzammil &amp; Nazema — Engagement Invitation • Saturday, 9 January 2027</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cinzel, Cormorant Garamond, Great Vibes, and Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forestOlive: '#1e3528',
+            deepOlive: '#294635',
+            creamParchment: '#fbf8f1',
+            warmIvory: '#f4efe4',
+            cardPaper: '#fffdf8',
+            charcoalInk: '#1c221e',
+            mutedSage: '#55635a',
+            antiqueGold: '#b68d40',
+            brightGold: '#d4af37',
+            paleGold: '#ebd698',
+            bronzeGold: '#8c6826'
+          },
+          fontFamily: {
+            display: ['"Cinzel"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'Times New Roman', 'serif'],
+            script: ['"Great Vibes"', '"Cormorant Garamond"', 'cursive', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #14241b;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      background: radial-gradient(circle at top, #1e3528 0%, #101e16 100%);
+      color: #1c221e;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* =========================================================
+       1. ROYAL OLIVE-GREEN SILK CURTAIN ENTRANCE OVERLAY
+       ========================================================= */
+    #curtainOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: flex;
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .silk-fabric {
+      background-color: #1e3528;
+      background-image:
+        radial-gradient(circle at 28% 20%, rgba(235, 214, 152, 0.16) 0%, transparent 48%),
+        radial-gradient(circle at 72% 82%, rgba(41, 70, 53, 0.55) 0%, transparent 55%),
+        linear-gradient(135deg, #1e3528 0%, #294635 50%, #16281e 100%);
+    }
+
+    .silk-vertical-pleats {
+      background-image:
+        linear-gradient(180deg, rgba(10, 18, 13, 0.52) 0%, rgba(10, 18, 13, 0) 16%, rgba(10, 18, 13, 0) 84%, rgba(10, 18, 13, 0.58) 100%),
+        repeating-linear-gradient(
+          90deg,
+          rgba(255, 253, 248, 0.025) 0px,
+          rgba(235, 214, 152, 0.08) 12px,
+          rgba(10, 18, 13, 0.3) 26px,
+          rgba(255, 253, 248, 0.02) 40px
+        );
+    }
+
+    #leftCurtain,
+    #rightCurtain {
+      transition: transform 1.2s cubic-bezier(0.76, 0, 0.24, 1), box-shadow 1.2s ease;
+      will-change: transform;
+    }
+
+    #curtainOverlay.curtains-opened #leftCurtain {
+      transform: translateX(-100%);
+      box-shadow: 24px 0 50px rgba(8, 14, 10, 0.7);
+    }
+
+    #curtainOverlay.curtains-opened #rightCurtain {
+      transform: translateX(100%);
+      box-shadow: -24px 0 50px rgba(8, 14, 10, 0.7);
+    }
+
+    #curtainOverlay.curtains-opened #openCurtainBtn {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.84);
+      pointer-events: none;
+    }
+
+    /* Guarantee zero scroll/touch blocking once opened */
+    #curtainOverlay.curtains-hidden {
+      visibility: hidden !important;
+      pointer-events: none !important;
+    }
+
+    #openCurtainBtn {
+      transition: opacity 0.45s ease, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+      box-shadow:
+        0 26px 64px rgba(8, 14, 10, 0.72),
+        0 6px 24px rgba(212, 175, 55, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.96);
+    }
+
+    #openCurtainBtn:hover {
+      transform: translate(-50%, -50%) scale(1.03);
+      box-shadow:
+        0 30px 72px rgba(8, 14, 10, 0.76),
+        0 8px 32px rgba(235, 214, 152, 0.58),
+        inset 0 1px 0 rgba(255, 255, 255, 1);
+    }
+
+    @keyframes goldButtonPulse {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.55);
+        transform: scale(1);
+      }
+      50% {
+        box-shadow: 0 0 0 7px rgba(212, 175, 55, 0);
+        transform: scale(1.035);
+      }
+    }
+
+    .tap-btn-pulse {
+      animation: goldButtonPulse 2.4s ease-in-out infinite;
+    }
+
+    /* =========================================================
+       2. EDITORIAL PARCHMENT & SPACIOUS HEART SCRATCH GEOMETRY
+       ========================================================= */
+    .parchment-shell {
+      background-color: #fbf8f1;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(182, 141, 64, 0.11) 0%, transparent 56%),
+        radial-gradient(circle at 50% 100%, rgba(30, 53, 40, 0.07) 0%, transparent 56%);
+    }
+
+    .heart-stage-dimensions {
+      width: min(310px, 86vw);
+      height: 285px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .heart-clip-container {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      clip-path: url(#exactSymmetricalHeartClip);
+      -webkit-clip-path: url(#exactSymmetricalHeartClip);
+    }
+
+    /* Spacious Safe-Zone Padding Keeps All Names & Dates Centered in Heart Belly */
+    .heart-safe-zone {
+      width: 100%;
+      height: 100%;
+      padding: 58px 46px 76px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    #scratchCanvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      cursor: grab;
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    #scratchCanvas:active {
+      cursor: grabbing;
+    }
+
+    #scratchCanvas.foil-cleared {
+      opacity: 0 !important;
+      transform: scale(1.05);
+      pointer-events: none !important;
+    }
+
+    @keyframes sparkleConfettiBurst {
+      0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(0.45) rotate(0deg);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(var(--dx), var(--dy)) scale(1.35) rotate(170deg);
+      }
+    }
+
+    .gold-sparkle-particle {
+      position: absolute;
+      width: 9px;
+      height: 9px;
+      border-radius: 9999px;
+      background: radial-gradient(circle, #fffdf8 0%, #ebd698 45%, #d4af37 80%, transparent 100%);
+      pointer-events: none;
+      z-index: 30;
+      animation: sparkleConfettiBurst 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .hero-couple-script {
+      font-size: clamp(2.85rem, 11vw, 3.85rem);
+      line-height: 1.08;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center sm:py-6 sm:px-4">
+
+  <!-- Shared Exact Symmetrical Heart Clip-Path Definition (Cross-Browser iOS/Android/Desktop) -->
+  <svg width="0" height="0" class="absolute pointer-events-none" aria-hidden="true">
+    <defs>
+      <clipPath id="exactSymmetricalHeartClip" clipPathUnits="objectBoundingBox">
+        <path d="M 0.5,0.94 C 0.14,0.72 0.01,0.48 0.01,0.29 C 0.01,0.13 0.13,0.02 0.27,0.02 C 0.37,0.02 0.45,0.08 0.5,0.16 C 0.55,0.08 0.63,0.02 0.73,0.02 C 0.87,0.02 0.99,0.13 0.99,0.29 C 0.99,0.48 0.86,0.72 0.5,0.94 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- =========================================================
+       1. ROYAL OLIVE-GREEN SILK CURTAIN ENTRANCE COVER
+       ========================================================= -->
+  <div id="curtainOverlay" role="dialog" aria-modal="true" aria-label="Muzammil and Nazema Engagement Invitation Cover">
+    <!-- Left Silk Curtain Half -->
+    <div id="leftCurtain" class="relative w-1/2 h-full silk-fabric silk-vertical-pleats flex flex-col justify-between p-4 sm:p-7">
+      <!-- Double-Lined Antique Gold Border Frames -->
+      <div class="pointer-events-none absolute inset-y-4 left-4 right-2 border-y border-l border-brightGold/65 rounded-l-2xl"></div>
+      <div class="pointer-events-none absolute inset-y-6 left-6 right-3.5 border-y border-l border-paleGold/35 rounded-l-xl"></div>
+
+      <!-- Top-Left Gold Foil Corner Filigree SVG -->
+      <svg class="w-24 h-24 sm:w-28 sm:h-28 text-paleGold/70" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M12 108 C18 54, 52 24, 108 14" />
+        <path d="M30 74 C20 62, 24 44, 38 42 C41 56, 36 66, 30 74 Z" fill="currentColor" fill-opacity="0.18" />
+        <path d="M56 46 C48 32, 58 18, 72 20 C70 34, 64 42, 56 46 Z" fill="currentColor" fill-opacity="0.18" />
+        <path d="M38 86 C52 88, 64 80, 68 68 C54 68, 44 75, 38 86 Z" fill="currentColor" fill-opacity="0.14" />
+        <circle cx="86" cy="23" r="2.2" fill="currentColor" />
+      </svg>
+
+      <!-- Central Seam Shadow & Gold Trim -->
+      <div class="absolute top-0 bottom-0 right-0 w-[6px] bg-gradient-to-r from-transparent via-brightGold/80 to-[#080e0a]/90"></div>
+      <div class="absolute top-0 bottom-0 right-[6px] w-[1px] bg-paleGold/75"></div>
+
+      <!-- Bottom-Left Gold Foil Corner Filigree SVG -->
+      <svg class="w-24 h-24 sm:w-28 sm:h-28 text-paleGold/60 self-start" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M14 14 C22 64, 54 92, 106 104" />
+        <path d="M32 48 C22 58, 25 74, 38 76 C41 64, 37 55, 32 48 Z" fill="currentColor" fill-opacity="0.18" />
+        <path d="M58 74 C50 86, 59 98, 72 97 C70 84, 65 78, 58 74 Z" fill="currentColor" fill-opacity="0.18" />
+      </svg>
+    </div>
+
+    <!-- Right Silk Curtain Half -->
+    <div id="rightCurtain" class="relative w-1/2 h-full silk-fabric silk-vertical-pleats flex flex-col justify-between items-end p-4 sm:p-7">
+      <!-- Double-Lined Antique Gold Border Frames -->
+      <div class="pointer-events-none absolute inset-y-4 right-4 left-2 border-y border-r border-brightGold/65 rounded-r-2xl"></div>
+      <div class="pointer-events-none absolute inset-y-6 right-6 left-3.5 border-y border-r border-paleGold/35 rounded-r-xl"></div>
+
+      <!-- Central Seam Shadow & Gold Trim -->
+      <div class="absolute top-0 bottom-0 left-0 w-[6px] bg-gradient-to-l from-transparent via-brightGold/80 to-[#080e0a]/90"></div>
+      <div class="absolute top-0 bottom-0 left-[6px] w-[1px] bg-paleGold/75"></div>
+
+      <!-- Top-Right Gold Foil Corner Filigree SVG -->
+      <svg class="w-24 h-24 sm:w-28 sm:h-28 text-paleGold/70 scale-x-[-1]" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M12 108 C18 54, 52 24, 108 14" />
+        <path d="M30 74 C20 62, 24 44, 38 42 C41 56, 36 66, 30 74 Z" fill="currentColor" fill-opacity="0.18" />
+        <path d="M56 46 C48 32, 58 18, 72 20 C70 34, 64 42, 56 46 Z" fill="currentColor" fill-opacity="0.18" />
+        <path d="M38 86 C52 88, 64 80, 68 68 C54 68, 44 75, 38 86 Z" fill="currentColor" fill-opacity="0.14" />
+        <circle cx="86" cy="23" r="2.2" fill="currentColor" />
+      </svg>
+
+      <!-- Bottom-Right Gold Foil Corner Filigree SVG -->
+      <svg class="w-24 h-24 sm:w-28 sm:h-28 text-paleGold/60 self-end scale-x-[-1]" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M14 14 C22 64, 54 92, 106 104" />
+        <path d="M32 48 C22 58, 25 74, 38 76 C41 64, 37 55, 32 48 Z" fill="currentColor" fill-opacity="0.18" />
+        <path d="M58 74 C50 86, 59 98, 72 97 C70 84, 65 78, 58 74 Z" fill="currentColor" fill-opacity="0.18" />
+      </svg>
+    </div>
+
+    <!-- Layered Ivory-and-Gold Wax-Seal Medallion ("Tap to Open") -->
+    <button
+      id="openCurtainBtn"
+      type="button"
+      aria-label="Tap to open Muzammil and Nazema engagement invitation"
+      class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-50 w-60 h-[314px] rounded-[120px] bg-gradient-to-b from-cardPaper via-[#f7f1e3] to-[#eadbc0] border-2 border-brightGold p-2.5 flex flex-col items-center justify-center cursor-pointer focus:outline-none focus:ring-4 focus:ring-paleGold/60">
+      <div class="w-full h-full rounded-[110px] border border-bronzeGold/75 p-1.5 flex items-center justify-center">
+        <div class="w-full h-full rounded-[102px] border border-dashed border-bronzeGold/55 flex flex-col items-center justify-between py-5 px-3 text-center">
+
+          <!-- Interlocking Rings & Ceremony Title -->
+          <div class="flex flex-col items-center">
+            <svg class="w-11 h-6 text-bronzeGold mb-1" viewBox="0 0 64 32" fill="none">
+              <circle cx="25" cy="18" r="9.5" stroke="#b68d40" stroke-width="2" />
+              <circle cx="39" cy="18" r="9.5" stroke="#1e3528" stroke-width="2" />
+              <polygon points="39,4 43,8 39,11 35,8" fill="#fffdf8" stroke="#8c6826" stroke-width="1.2" />
+            </svg>
+            <span class="font-display text-[9.5px] font-semibold tracking-[0.22em] text-forestOlive uppercase leading-tight">
+              Engagement Ceremony
+            </span>
+          </div>
+
+          <!-- Large M & N Monogram -->
+          <div class="my-1">
+            <p class="font-script text-[48px] text-charcoalInk leading-none">
+              M <span class="text-bronzeGold text-3xl">&amp;</span> N
+            </p>
+            <p class="text-[9.5px] font-semibold tracking-[0.2em] text-mutedSage uppercase mt-1.5">
+              Muzammil &amp; Nazema
+            </p>
+            <div class="h-[1px] w-16 mx-auto bg-gradient-to-r from-transparent via-brightGold to-transparent mt-2"></div>
+          </div>
+
+          <!-- Date & Interactive Tap to Open Pill -->
+          <div class="flex flex-col items-center">
+            <span class="font-display text-[11px] font-semibold tracking-[0.26em] text-bronzeGold uppercase mb-2.5">
+              09 &middot; 01 &middot; 2027
+            </span>
+            <span class="tap-btn-pulse inline-flex items-center justify-center px-5 py-2 rounded-full bg-gradient-to-r from-forestOlive via-deepOlive to-forestOlive text-cardPaper text-[10px] font-semibold tracking-[0.22em] uppercase border border-brightGold shadow-md">
+              Tap to Open
+            </span>
+          </div>
+
+        </div>
+      </div>
+    </button>
+  </div>
+
+  <!-- =========================================================
+       MAIN EDITORIAL INVITATION CONTAINER
+       ========================================================= -->
+  <div class="relative w-full max-w-[470px] min-h-screen sm:min-h-[880px] parchment-shell sm:rounded-[34px] shadow-[0_32px_90px_rgba(0,0,0,0.72)] overflow-x-clip border border-antiqueGold/55">
+
+    <!-- Top Floating Utility Bar (Ambient Chime & Replay Cover) -->
+    <div id="floatingTopBar" class="sticky top-3 z-30 px-4 flex items-center justify-end gap-2 opacity-0 pointer-events-none transition-opacity duration-500">
+      <button
+        id="ambientChimeBtn"
+        type="button"
+        aria-label="Toggle subtle harmonic chime"
+        class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-cardPaper/95 text-forestOlive border border-antiqueGold/70 text-[11px] font-semibold shadow-md backdrop-blur-sm hover:bg-white active:scale-95 transition">
+        <span class="text-bronzeGold font-bold">♪</span>
+        <span id="ambientChimeText">Chime Off</span>
+      </button>
+
+      <button
+        id="replayCoverBtn"
+        type="button"
+        aria-label="Replay curtain entrance"
+        class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-forestOlive/95 text-cardPaper border border-brightGold/65 text-[11px] font-semibold shadow-md backdrop-blur-sm hover:bg-deepOlive active:scale-95 transition">
+        <span>Replay Cover</span>
+      </button>
+    </div>
+
+    <main class="px-4 sm:px-5 pt-3 pb-14 space-y-8">
+
+      <!-- =========================================================
+           2. EDITORIAL CREAM CARD & ALIGNED CURVED ARCH HEADER
+           ========================================================= -->
+      <header class="relative text-center pt-5 pb-6 px-3.5 sm:px-5 rounded-3xl bg-cardPaper border border-antiqueGold/55 shadow-sm overflow-hidden">
+        <div class="pointer-events-none absolute inset-2.5 rounded-2xl border border-antiqueGold/25"></div>
+
+        <!-- Arabic Bismillah -->
+        <div class="relative z-10 mb-1">
+          <p class="font-serif italic text-2xl text-forestOlive tracking-wide" lang="ar">
+            بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
+          </p>
+        </div>
+
+        <!-- Responsive Curved SVG Arch (viewBox="0 0 420 155", centered <textPath>) -->
+        <div class="relative z-10 w-full max-w-[390px] mx-auto my-0.5">
+          <svg
+            viewBox="0 0 420 155"
+            class="w-full h-auto block overflow-visible"
+            role="img"
+            aria-label="Bismillahir Rahmanir Rahim — Engagement Ceremony">
+            <defs>
+              <linearGradient id="archMetallicGold" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#8c6826" />
+                <stop offset="50%" stop-color="#d4af37" />
+                <stop offset="100%" stop-color="#8c6826" />
+              </linearGradient>
+              <path id="bismillahArchPath" d="M 40,128 A 170,96 0 0,1 380,128" fill="none" />
+            </defs>
+
+            <!-- Outer & Inner Delicate Arch Filigree Lines -->
+            <path d="M 28,136 A 182,106 0 0,1 392,136" fill="none" stroke="#b68d40" stroke-opacity="0.36" stroke-width="1" />
+            <path d="M 56,130 A 154,84 0 0,1 364,130" fill="none" stroke="#b68d40" stroke-opacity="0.28" stroke-width="0.9" stroke-dasharray="3 3" />
+
+            <!-- Curved Arch Text -->
+            <text
+              fill="url(#archMetallicGold)"
+              font-family="Cinzel, Cormorant Garamond, Georgia, serif"
+              font-size="13.5"
+              font-weight="700"
+              letter-spacing="3.6">
+              <textPath href="#bismillahArchPath" startOffset="50%" text-anchor="middle">
+                BISMILLAHIR RAHMANIR RAHIM
+              </textPath>
+            </text>
+
+            <!-- Interlocking Gold Wedding Rings & Olive Botanical Sprigs Nestled Cleanly Underneath -->
+            <g transform="translate(210, 102)">
+              <circle cx="-13" cy="0" r="15" stroke="#d4af37" stroke-width="2.1" fill="none" />
+              <circle cx="13" cy="0" r="15" stroke="#1e3528" stroke-width="2.1" fill="none" />
+              <!-- Solitaire Diamond -->
+              <polygon points="13,-22 18,-16 13,-12 8,-16" fill="#fffdf8" stroke="#8c6826" stroke-width="1.3" />
+              <!-- Left Olive Sprig -->
+              <path d="M-34 7 C-52 5, -65 -4, -74 -13" stroke="#1e3528" stroke-width="1.2" />
+              <ellipse cx="-48" cy="1" rx="5.8" ry="2.8" transform="rotate(-25 -48 1)" fill="#294635" opacity="0.9" />
+              <ellipse cx="-61" cy="-6" rx="5.8" ry="2.8" transform="rotate(-35 -61 -6)" fill="#294635" opacity="0.9" />
+              <!-- Right Olive Sprig -->
+              <path d="M34 7 C52 5, 65 -4, 74 -13" stroke="#1e3528" stroke-width="1.2" />
+              <ellipse cx="48" cy="1" rx="5.8" ry="2.8" transform="rotate(25 48 1)" fill="#294635" opacity="0.9" />
+              <ellipse cx="61" cy="-6" rx="5.8" ry="2.8" transform="rotate(35 61 -6)" fill="#294635" opacity="0.9" />
+            </g>
+          </svg>
+        </div>
+
+        <p class="font-display text-[10.5px] font-semibold uppercase tracking-[0.26em] text-bronzeGold -mt-1 mb-2">
+          Engagement Ceremony
+        </p>
+
+        <!-- Couple Display Title -->
+        <div class="relative z-10">
+          <h1 class="font-script hero-couple-script text-charcoalInk">
+            Muzammil
+          </h1>
+
+          <div class="flex items-center justify-center gap-3 my-1">
+            <span class="h-[1px] w-12 bg-antiqueGold/75"></span>
+            <span class="font-serif italic text-3xl text-bronzeGold">&amp;</span>
+            <span class="h-[1px] w-12 bg-antiqueGold/75"></span>
+          </div>
+
+          <h2 class="font-script hero-couple-script text-charcoalInk">
+            Nazema
+          </h2>
+
+          <p class="mt-3.5 inline-block px-4 py-1.5 rounded-full bg-warmIvory border border-antiqueGold/60 text-[11px] font-semibold uppercase tracking-[0.18em] text-forestOlive">
+            Saturday, 9 January 2027 &bull; 7:00 PM Onwards
+          </p>
+        </div>
+      </header>
+
+      <!-- =========================================================
+           3. SYMMETRICAL FAMILY BLESSINGS CARD
+           ========================================================= -->
+      <section aria-labelledby="family-blessings-title" class="rounded-3xl bg-cardPaper border border-antiqueGold/55 p-5 sm:p-6 text-center shadow-sm space-y-4">
+        <p id="family-blessings-title" class="font-display text-[10.5px] font-semibold uppercase tracking-[0.24em] text-bronzeGold">
+          With the Blessings of Both Families
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <!-- Groom's Parents -->
+          <div class="p-3.5 rounded-2xl bg-warmIvory border border-antiqueGold/40 flex flex-col justify-center">
+            <span class="text-[9.5px] font-bold uppercase tracking-[0.2em] text-mutedSage mb-1">
+              Groom&apos;s Parents
+            </span>
+            <p class="font-serif text-2xl font-bold text-forestOlive leading-tight">
+              Muzammil
+            </p>
+            <p class="font-serif text-base text-mutedSage mt-1 leading-snug">
+              Son of<br />
+              <span class="font-semibold text-charcoalInk">Mr. Mukhtar &amp; Mrs. Shamim</span>
+            </p>
+          </div>
+
+          <!-- Bride's Parents -->
+          <div class="p-3.5 rounded-2xl bg-warmIvory border border-antiqueGold/40 flex flex-col justify-center">
+            <span class="text-[9.5px] font-bold uppercase tracking-[0.2em] text-mutedSage mb-1">
+              Bride&apos;s Parents
+            </span>
+            <p class="font-serif text-2xl font-bold text-forestOlive leading-tight">
+              Nazema
+            </p>
+            <p class="font-serif text-base text-mutedSage mt-1 leading-snug">
+              Daughter of<br />
+              <span class="font-semibold text-charcoalInk">Mr. Naeem &amp; Mrs. Afsana</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-center gap-2.5">
+          <span class="h-[1px] w-12 bg-antiqueGold/65"></span>
+          <span class="text-bronzeGold text-xs">✦</span>
+          <span class="h-[1px] w-12 bg-antiqueGold/65"></span>
+        </div>
+
+        <p class="font-serif text-lg sm:text-xl text-charcoalInk/95 leading-relaxed">
+          Together with our beloved parents, we cordially request the honour of your presence and heartfelt duas as we celebrate our <span class="italic font-semibold text-forestOlive">Engagement Ceremony</span>.
+        </p>
+      </section>
+
+      <!-- =========================================================
+           4. PERFECTLY ALIGNED HEART SCRATCH-TO-REVEAL DATE CARD
+           ========================================================= -->
+      <section aria-labelledby="scratch-card-heading" class="rounded-3xl bg-cardPaper border border-antiqueGold/55 p-5 text-center shadow-sm">
+        <p class="font-display text-[10px] font-semibold uppercase tracking-[0.24em] text-bronzeGold">
+          Interactive Keepsake
+        </p>
+        <h3 id="scratch-card-heading" class="font-script text-4xl text-charcoalInk mt-0.5">
+          Scratch to Reveal
+        </h3>
+        <p id="scratchInstructionSubtitle" class="text-xs text-mutedSage mt-1 mb-4">
+          Rub across the gold foil heart to unveil our engagement date
+        </p>
+
+        <!-- Spacious 310x285 Heart Stage with Exact Symmetrical Clip-Path & Gold Frame -->
+        <div id="scratchHeartStage" class="heart-stage-dimensions flex items-center justify-center">
+          <!-- Matching Gold Heart Outline SVG (310x285) -->
+          <svg
+            viewBox="0 0 310 285"
+            preserveAspectRatio="none"
+            class="pointer-events-none absolute inset-0 w-full h-full z-20 drop-shadow-[0_12px_22px_rgba(30,53,40,0.2)]"
+            aria-hidden="true">
+            <path
+              d="M 155,267.9 C 43.4,205.2 3.1,136.8 3.1,82.65 C 3.1,37.05 40.3,5.7 83.7,5.7 C 114.7,5.7 139.5,22.8 155,45.6 C 170.5,22.8 195.3,5.7 226.3,5.7 C 269.7,5.7 306.9,37.05 306.9,82.65 C 306.9,136.8 266.6,205.2 155,267.9 Z"
+              fill="none"
+              stroke="#b68d40"
+              stroke-width="3.2" />
+          </svg>
+
+          <!-- Heart-Clipped Container -->
+          <div class="heart-clip-container">
+            <!-- Revealed Content Centered Strictly in Widest Central Heart Belly -->
+            <div class="heart-safe-zone bg-gradient-to-b from-cardPaper via-[#faf3e4] to-[#f1e4c9]">
+              <span class="font-display text-[9.5px] font-bold uppercase tracking-[0.22em] text-bronzeGold">
+                Save the Date
+              </span>
+
+              <p
+                class="font-script text-forestOlive mt-1 max-w-[205px]"
+                style="font-size: clamp(23px, 6.2vw, 28px); line-height: 1.15;">
+                Muzammil &amp; Nazema
+              </p>
+
+              <!-- Delicate Gold Diamond Divider -->
+              <div class="flex items-center justify-center gap-1.5 my-1.5 w-28">
+                <span class="h-[1px] flex-1 bg-antiqueGold/75"></span>
+                <span class="w-1.5 h-1.5 rotate-45 bg-bronzeGold"></span>
+                <span class="h-[1px] flex-1 bg-antiqueGold/75"></span>
+              </div>
+
+              <p class="font-serif text-[18px] font-bold text-charcoalInk leading-tight">
+                9 January 2027
+              </p>
+
+              <p class="text-[12px] font-semibold text-mutedSage mt-0.5">
+                Saturday &bull; 7:00 PM
+              </p>
+
+              <p class="font-serif italic text-[11.5px] text-bronzeGold mt-1">
+                Insha&apos;Allah
+              </p>
+            </div>
+
+            <!-- High-DPI Metallic Antique Gold Foil Canvas -->
+            <canvas
+              id="scratchCanvas"
+              width="310"
+              height="285"
+              class="absolute inset-0 z-10">
+            </canvas>
+          </div>
+        </div>
+
+        <!-- Accessible Reveal Date & Reset Scratch Buttons -->
+        <div class="mt-4 flex items-center justify-center gap-3">
+          <button
+            id="revealDateBtn"
+            type="button"
+            class="px-4 py-2 rounded-full bg-forestOlive text-cardPaper border border-brightGold/70 text-[10.5px] font-semibold uppercase tracking-[0.16em] shadow-sm hover:bg-deepOlive active:scale-95 transition">
+            Reveal Date
+          </button>
+          <button
+            id="resetScratchBtn"
+            type="button"
+            class="px-4 py-2 rounded-full bg-warmIvory text-mutedSage border border-antiqueGold/60 text-[10.5px] font-semibold uppercase tracking-[0.16em] hover:text-charcoalInk hover:bg-white active:scale-95 transition">
+            Reset Scratch
+          </button>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           5. LIVE COUNTDOWN & NIKAH STATUS CARD
+           ========================================================= -->
+      <section aria-labelledby="countdown-card-heading" class="rounded-3xl silk-fabric text-cardPaper p-5 sm:p-6 text-center shadow-lg border border-brightGold/65">
+        <!-- Segmented Toggle Pill -->
+        <div class="inline-flex items-center p-1 rounded-full bg-black/30 border border-brightGold/45 mb-3">
+          <button
+            id="tabEngagementBtn"
+            type="button"
+            class="px-3 py-1.5 rounded-full text-[9.5px] font-semibold uppercase tracking-[0.12em] bg-brightGold text-charcoalInk shadow-xs transition">
+            Engagement (9 Jan 2027 &bull; 7 PM)
+          </button>
+          <button
+            id="tabNikahBtn"
+            type="button"
+            class="px-3 py-1.5 rounded-full text-[9.5px] font-semibold uppercase tracking-[0.12em] text-cardPaper/85 hover:text-white transition">
+            Nikah Status
+          </button>
+        </div>
+
+        <h3 id="countdown-card-heading" class="font-script text-4xl text-cardPaper">
+          Counting Down to Engagement
+        </h3>
+
+        <p id="countdownSubtitlePill" class="mt-1 inline-block px-3.5 py-1 rounded-full bg-white/10 border border-paleGold/40 text-[10px] font-semibold tracking-[0.16em] text-paleGold uppercase">
+          Saturday, 9 January 2027 &bull; 7:00 PM IST
+        </p>
+
+        <!-- 4-Card Tabular Live Countdown -->
+        <div id="countdownBoxesGrid" class="grid grid-cols-4 gap-2 mt-4">
+          <div class="rounded-2xl bg-white/10 border border-brightGold/45 py-3 px-1">
+            <div id="cdDays" class="font-serif text-3xl sm:text-4xl font-bold text-cardPaper tabular-nums">00</div>
+            <div class="text-[9.5px] font-semibold uppercase tracking-[0.18em] text-paleGold mt-0.5">DAYS</div>
+          </div>
+          <div class="rounded-2xl bg-white/10 border border-brightGold/45 py-3 px-1">
+            <div id="cdHours" class="font-serif text-3xl sm:text-4xl font-bold text-cardPaper tabular-nums">00</div>
+            <div class="text-[9.5px] font-semibold uppercase tracking-[0.18em] text-paleGold mt-0.5">HOURS</div>
+          </div>
+          <div class="rounded-2xl bg-white/10 border border-brightGold/45 py-3 px-1">
+            <div id="cdMins" class="font-serif text-3xl sm:text-4xl font-bold text-cardPaper tabular-nums">00</div>
+            <div class="text-[9.5px] font-semibold uppercase tracking-[0.18em] text-paleGold mt-0.5">MINS</div>
+          </div>
+          <div class="rounded-2xl bg-white/10 border border-brightGold/45 py-3 px-1">
+            <div id="cdSecs" class="font-serif text-3xl sm:text-4xl font-bold text-cardPaper tabular-nums">00</div>
+            <div class="text-[9.5px] font-semibold uppercase tracking-[0.18em] text-paleGold mt-0.5">SECS</div>
+          </div>
+        </div>
+
+        <!-- Nikah Status Announcement Panel -->
+        <div id="nikahAnnouncementBox" class="hidden mt-4 rounded-2xl bg-white/10 border border-brightGold/55 p-4 space-y-1.5">
+          <p class="font-display text-[10px] font-bold uppercase tracking-[0.24em] text-paleGold">
+            Sacred Union
+          </p>
+          <p class="font-serif text-2xl sm:text-3xl font-semibold text-cardPaper">
+            Nikah Date Coming Soon &mdash; Insha&apos;Allah
+          </p>
+          <p class="text-xs text-cardPaper/85 leading-relaxed max-w-xs mx-auto">
+            Official Nikah &amp; Walima dates will be shared with family and friends shortly after the Engagement Ceremony.
+          </p>
+        </div>
+
+        <!-- Persistent Nikah Announcement Badge -->
+        <div class="mt-3.5 pt-3 border-t border-brightGold/30 flex items-center justify-center">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-black/25 border border-brightGold/40 text-[10px] font-semibold uppercase tracking-[0.16em] text-paleGold">
+            <span>✦</span>
+            <span>Nikah Date Coming Soon &mdash; Insha&apos;Allah</span>
+          </span>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           6. CEREMONY SCHEDULE (EVENING STARTING AT 7:00 PM)
+           ========================================================= -->
+      <section aria-labelledby="ceremony-schedule-heading" class="rounded-3xl bg-cardPaper border border-antiqueGold/55 p-5 sm:p-6 shadow-sm space-y-4">
+        <div class="text-center">
+          <p class="font-display text-[10px] font-semibold uppercase tracking-[0.24em] text-bronzeGold">
+            Saturday, 9 January 2027 &bull; Evening
+          </p>
+          <h3 id="ceremony-schedule-heading" class="font-script text-4xl text-charcoalInk mt-0.5">
+            Ceremony Schedule
+          </h3>
+        </div>
+
+        <div class="space-y-3">
+          <!-- 7:00 PM — Welcome & Dua -->
+          <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-warmIvory border border-antiqueGold/40">
+            <div class="w-10 h-10 rounded-full bg-forestOlive text-paleGold flex items-center justify-center shrink-0 font-display text-sm font-bold border border-brightGold/60">
+              I
+            </div>
+            <div>
+              <p class="text-[10.5px] font-bold uppercase tracking-[0.16em] text-bronzeGold">7:00 PM</p>
+              <h4 class="font-serif text-xl font-bold text-charcoalInk">Welcome &amp; Dua</h4>
+              <p class="text-xs text-mutedSage mt-0.5 leading-relaxed">
+                Arrival of guests, warm welcome &amp; opening prayers.
+              </p>
+            </div>
+          </div>
+
+          <!-- 7:45 PM — Ring Exchange Ceremony -->
+          <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-warmIvory border border-antiqueGold/40">
+            <div class="w-10 h-10 rounded-full bg-forestOlive text-paleGold flex items-center justify-center shrink-0 font-display text-sm font-bold border border-brightGold/60">
+              II
+            </div>
+            <div>
+              <p class="text-[10.5px] font-bold uppercase tracking-[0.16em] text-bronzeGold">7:45 PM</p>
+              <h4 class="font-serif text-xl font-bold text-charcoalInk">Ring Exchange Ceremony</h4>
+              <p class="text-xs text-mutedSage mt-0.5 leading-relaxed">
+                Muzammil &amp; Nazema exchange rings amidst family blessings.
+              </p>
+            </div>
+          </div>
+
+          <!-- 8:30 PM — Family Portraits & Celebration -->
+          <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-warmIvory border border-antiqueGold/40">
+            <div class="w-10 h-10 rounded-full bg-forestOlive text-paleGold flex items-center justify-center shrink-0 font-display text-sm font-bold border border-brightGold/60">
+              III
+            </div>
+            <div>
+              <p class="text-[10.5px] font-bold uppercase tracking-[0.16em] text-bronzeGold">8:30 PM</p>
+              <h4 class="font-serif text-xl font-bold text-charcoalInk">Family Portraits &amp; Celebration</h4>
+              <p class="text-xs text-mutedSage mt-0.5 leading-relaxed">
+                Photographs with both families and joyful moments.
+              </p>
+            </div>
+          </div>
+
+          <!-- 9:15 PM — Dinner Feast -->
+          <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-warmIvory border border-antiqueGold/40">
+            <div class="w-10 h-10 rounded-full bg-forestOlive text-paleGold flex items-center justify-center shrink-0 font-display text-sm font-bold border border-brightGold/60">
+              IV
+            </div>
+            <div>
+              <p class="text-[10.5px] font-bold uppercase tracking-[0.16em] text-bronzeGold">9:15 PM</p>
+              <h4 class="font-serif text-xl font-bold text-charcoalInk">Dinner Feast</h4>
+              <p class="text-xs text-mutedSage mt-0.5 leading-relaxed">
+                Traditional celebratory dinner served for all guests.
+              </p>
+            </div>
+          </div>
+
+          <!-- Coming Soon — Nikah & Walima Ceremony -->
+          <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-forestOlive text-cardPaper border border-brightGold/65">
+            <div class="w-10 h-10 rounded-full bg-brightGold text-charcoalInk flex items-center justify-center shrink-0 font-display text-sm font-bold">
+              V
+            </div>
+            <div>
+              <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-paleGold">Coming Soon</p>
+              <h4 class="font-serif text-xl font-bold text-cardPaper">Nikah &amp; Walima Ceremony</h4>
+              <p class="text-xs text-cardPaper/85 mt-0.5 leading-relaxed">
+                Date to be announced soon, Insha&apos;Allah.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Working Add to Calendar (.ics) Button -->
+        <div class="pt-1 text-center">
+          <button
+            id="downloadIcsBtn"
+            type="button"
+            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-5 py-2.5 rounded-full bg-forestOlive text-cardPaper border border-brightGold text-[10.5px] font-semibold uppercase tracking-[0.16em] shadow-sm hover:bg-deepOlive active:scale-95 transition">
+            <svg class="w-3.5 h-3.5 text-paleGold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            <span>Add to Calendar (.ics)</span>
+          </button>
+          <p id="icsSavedBanner" class="text-[11px] font-semibold text-forestOlive mt-1.5 hidden"></p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           7. SWIPEABLE COUPLE GALLERY & INSTANT PHOTO SWAPPER
+           ========================================================= -->
+      <section aria-labelledby="couple-gallery-heading" class="rounded-3xl bg-cardPaper border border-antiqueGold/55 p-4 sm:p-5 shadow-sm space-y-3.5">
+        <div class="text-center">
+          <p class="font-display text-[10px] font-semibold uppercase tracking-[0.24em] text-bronzeGold">
+            Cherished Keepsakes
+          </p>
+          <h3 id="couple-gallery-heading" class="font-script text-4xl text-charcoalInk mt-0.5">
+            Couple Gallery
+          </h3>
+
+          <!-- Swap / Upload Photos & Restore Default Art Controls -->
+          <div class="mt-2.5 flex flex-wrap items-center justify-center gap-2">
+            <label
+              for="bulkPhotoInput"
+              class="cursor-pointer inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-forestOlive text-cardPaper border border-brightGold/70 text-[10px] font-semibold uppercase tracking-[0.14em] shadow-xs hover:bg-deepOlive active:scale-95 transition">
+              <svg class="w-3.5 h-3.5 text-paleGold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <span>Swap / Upload Photos</span>
+            </label>
+            <input id="bulkPhotoInput" type="file" accept="image/*" multiple class="hidden" />
+            <input id="singleSlideInput" type="file" accept="image/*" class="hidden" />
+
+            <button
+              id="restoreDefaultArtBtn"
+              type="button"
+              class="hidden inline-flex items-center gap-1 px-3.5 py-2 rounded-full bg-warmIvory text-mutedSage border border-antiqueGold/60 text-[10px] font-semibold uppercase tracking-[0.14em] hover:text-charcoalInk active:scale-95 transition">
+              <span>Restore Default Art</span>
+            </button>
+          </div>
+          <p id="galleryFeedbackText" class="text-[11px] font-medium text-forestOlive mt-1.5 hidden"></p>
+        </div>
+
+        <!-- Horizontal Swipeable Slider Viewport -->
+        <div
+          id="galleryViewport"
+          class="relative rounded-2xl overflow-hidden bg-warmIvory border border-antiqueGold/55 p-2 select-none">
+          <div class="overflow-hidden rounded-xl">
+            <div id="galleryTrack" class="flex transition-transform duration-500 ease-out">
+              <!-- Slides rendered via JavaScript -->
+            </div>
+          </div>
+
+          <!-- Previous / Next Arrow Buttons -->
+          <button
+            id="galleryPrevBtn"
+            type="button"
+            aria-label="Previous slide"
+            class="absolute top-[135px] left-3.5 -translate-y-1/2 w-9 h-9 rounded-full bg-cardPaper/95 text-forestOlive border border-antiqueGold shadow-md flex items-center justify-center text-xl font-serif hover:bg-white active:scale-95 transition z-10">
+            ‹
+          </button>
+          <button
+            id="galleryNextBtn"
+            type="button"
+            aria-label="Next slide"
+            class="absolute top-[135px] right-3.5 -translate-y-1/2 w-9 h-9 rounded-full bg-cardPaper/95 text-forestOlive border border-antiqueGold shadow-md flex items-center justify-center text-xl font-serif hover:bg-white active:scale-95 transition z-10">
+            ›
+          </button>
+        </div>
+
+        <!-- Clickable Pagination Dots & Counter -->
+        <div class="flex items-center justify-between px-2 pt-0.5">
+          <div id="galleryDotsRow" class="flex items-center gap-2"></div>
+          <span id="galleryCounterBadge" class="text-[11px] font-semibold tracking-widest text-bronzeGold">1 / 4</span>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           8. VENUE & DIRECT GOOGLE MAPS NAVIGATION
+           ========================================================= -->
+      <section aria-labelledby="venue-directions-heading" class="rounded-3xl bg-cardPaper border border-antiqueGold/55 p-5 sm:p-6 text-center shadow-sm space-y-4">
+        <div>
+          <p class="font-display text-[10px] font-semibold uppercase tracking-[0.24em] text-bronzeGold">
+            Location &amp; Navigation
+          </p>
+          <h3 id="venue-directions-heading" class="font-script text-4xl text-charcoalInk mt-0.5">
+            Celebration Venue
+          </h3>
+          <p class="text-xs text-mutedSage mt-1">
+            Saturday, 9 January 2027 &bull; 7:00 PM Onwards
+          </p>
+        </div>
+
+        <!-- Interactive Stylized Location Pin Preview -->
+        <div class="relative rounded-2xl overflow-hidden border border-antiqueGold/65 bg-[#eef2eb] shadow-inner">
+          <svg viewBox="0 0 360 175" class="w-full h-40 block select-none" role="img" aria-label="Engagement venue map preview">
+            <rect x="0" y="0" width="360" height="175" fill="#f1f4ed" />
+            <!-- Botanical Lawns -->
+            <rect x="16" y="16" width="96" height="54" rx="10" fill="#dbe4d4" />
+            <rect x="246" y="102" width="98" height="56" rx="10" fill="#dbe4d4" />
+            <!-- Avenues -->
+            <path d="M0 88 H360" stroke="#ffffff" stroke-width="11" />
+            <path d="M0 88 H360" stroke="#b68d40" stroke-width="1.5" stroke-dasharray="6 4" />
+            <path d="M132 0 V175" stroke="#ffffff" stroke-width="9" />
+            <path d="M234 0 V175" stroke="#ffffff" stroke-width="7" />
+            <!-- Labels -->
+            <text x="28" y="46" font-size="8" fill="#1e3528" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Olive Garden Pavilion</text>
+            <text x="255" y="133" font-size="8" fill="#1e3528" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Celebration Hall</text>
+            <!-- Forest Olive & Gold Location Pin -->
+            <g transform="translate(183, 88)">
+              <circle cx="0" cy="0" r="24" fill="#1e3528" opacity="0.15" />
+              <path d="M0 -27 C-10 -27, -17 -18, -17 -9 C-17 3, 0 16, 0 16 C0 16, 17 3, 17 -9 C17 -18, 10 -27, 0 -27 Z" fill="#1e3528" stroke="#d4af37" stroke-width="2" />
+              <circle cx="0" cy="-10" r="5" fill="#fffdf8" />
+            </g>
+          </svg>
+          <div class="px-3.5 py-2.5 bg-warmIvory/95 border-t border-antiqueGold/40 flex items-center justify-between text-left gap-2">
+            <div class="min-w-0">
+              <p class="text-[11px] font-bold text-charcoalInk truncate">Muzammil &amp; Nazema Engagement Venue</p>
+              <p class="text-[10px] text-mutedSage truncate">maps.app.goo.gl/kHuZXNUma9znSRuK6</p>
+            </div>
+            <span class="shrink-0 text-[10px] font-bold uppercase tracking-wider text-bronzeGold">9 Jan &bull; 7 PM</span>
+          </div>
+        </div>
+
+        <!-- Open in Google Maps + Copy Maps Link Buttons -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <a
+            href="https://maps.app.goo.gl/kHuZXNUma9znSRuK6?g_st=ic"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-gradient-to-r from-bronzeGold via-brightGold to-bronzeGold text-charcoalInk text-[10.5px] font-bold uppercase tracking-[0.14em] shadow-md hover:brightness-105 active:scale-[0.99] transition">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span>Open in Google Maps</span>
+          </a>
+
+          <button
+            id="copyMapsLinkBtn"
+            type="button"
+            class="inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-warmIvory text-forestOlive border border-antiqueGold/70 text-[10.5px] font-semibold uppercase tracking-[0.14em] hover:bg-white active:scale-[0.99] transition">
+            <svg class="w-4 h-4 text-bronzeGold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <span>Copy Maps Link</span>
+          </button>
+        </div>
+
+        <p id="copyLinkToast" class="text-xs font-semibold text-forestOlive hidden">
+          Copied! Google Maps link is ready to share.
+        </p>
+      </section>
+
+      <!-- =========================================================
+           9. RSVP & FAMILY AND FRIENDS BLESSINGS WALL
+           ========================================================= -->
+      <section aria-labelledby="rsvp-wall-heading" class="space-y-4">
+        <form id="rsvpBlessingsForm" class="rounded-3xl bg-cardPaper border border-antiqueGold/55 p-5 sm:p-6 shadow-sm space-y-3.5">
+          <div class="text-center">
+            <p class="font-display text-[10px] font-semibold uppercase tracking-[0.24em] text-bronzeGold">
+              Confirm &amp; Send Prayers
+            </p>
+            <h3 id="rsvp-wall-heading" class="font-script text-4xl text-charcoalInk mt-0.5">
+              RSVP &amp; Blessings
+            </h3>
+            <p class="text-xs text-mutedSage">
+              Let us know you&apos;re joining on 9 January 2027 and leave a dua
+            </p>
+          </div>
+
+          <div>
+            <label for="rsvpGuestName" class="block text-[10px] font-bold uppercase tracking-wider text-charcoalInk mb-1">
+              Guest Name
+            </label>
+            <input
+              id="rsvpGuestName"
+              type="text"
+              required
+              placeholder="Enter your full name"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-warmIvory border border-antiqueGold/50 text-sm text-charcoalInk focus:outline-none focus:border-forestOlive" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div>
+              <label for="rsvpAttendanceSelect" class="block text-[10px] font-bold uppercase tracking-wider text-charcoalInk mb-1">
+                Attendance
+              </label>
+              <select
+                id="rsvpAttendanceSelect"
+                class="w-full px-3 py-2.5 rounded-xl bg-warmIvory border border-antiqueGold/50 text-xs font-semibold text-charcoalInk focus:outline-none focus:border-forestOlive">
+                <option value="Joyfully Attending">Joyfully Attending</option>
+                <option value="Sending Duas">Sending Duas</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="rsvpGuestCount" class="block text-[10px] font-bold uppercase tracking-wider text-charcoalInk mb-1">
+                Number of Guests
+              </label>
+              <select
+                id="rsvpGuestCount"
+                class="w-full px-3 py-2.5 rounded-xl bg-warmIvory border border-antiqueGold/50 text-xs font-semibold text-charcoalInk focus:outline-none focus:border-forestOlive">
+                <option value="1 Guest">1 Guest</option>
+                <option value="2 Guests" selected>2 Guests</option>
+                <option value="3 Guests">3 Guests</option>
+                <option value="4 Guests">4 Guests</option>
+                <option value="5+ Family">5+ Family</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="rsvpDuaMessage" class="block text-[10px] font-bold uppercase tracking-wider text-charcoalInk mb-1">
+              Dua / Message for Muzammil &amp; Nazema
+            </label>
+            <textarea
+              id="rsvpDuaMessage"
+              rows="2"
+              required
+              placeholder="Write your heartfelt blessings and wishes..."
+              class="w-full px-3.5 py-2 rounded-xl bg-warmIvory border border-antiqueGold/50 text-sm text-charcoalInk focus:outline-none focus:border-forestOlive"></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full py-3 rounded-xl bg-forestOlive text-cardPaper border border-brightGold text-xs font-semibold uppercase tracking-[0.18em] shadow-md hover:bg-deepOlive active:scale-[0.99] transition">
+            Submit RSVP &amp; Blessing
+          </button>
+
+          <p id="rsvpSubmittedToast" class="hidden text-center text-xs font-semibold text-forestOlive bg-warmIvory border border-antiqueGold/50 rounded-xl py-2 px-3"></p>
+        </form>
+
+        <!-- Family & Friends Blessings Wall -->
+        <div class="rounded-3xl bg-cardPaper border border-antiqueGold/55 p-5 shadow-sm space-y-3">
+          <div class="flex items-center justify-between border-b border-antiqueGold/30 pb-2">
+            <span class="font-display text-[10.5px] font-bold uppercase tracking-[0.18em] text-bronzeGold">
+              Family &amp; Friends Blessings Wall
+            </span>
+            <span id="blessingsCountLabel" class="text-[11px] font-semibold text-mutedSage">3 Blessings</span>
+          </div>
+          <div id="blessingsWallContainer" class="space-y-2.5 max-h-64 overflow-y-auto pr-1"></div>
+        </div>
+      </section>
+
+      <!-- Clean Footer -->
+      <footer class="text-center pt-2 pb-4 border-t border-antiqueGold/35">
+        <p class="font-script text-3xl text-charcoalInk">Muzammil &amp; Nazema</p>
+        <p class="font-display text-[10px] font-semibold uppercase tracking-[0.22em] text-bronzeGold mt-1">
+          Muzammil &amp; Nazema &bull; 9 January 2027
+        </p>
+        <p class="text-[9.5px] uppercase tracking-[0.16em] text-mutedSage mt-1">
+          Mr. Mukhtar &amp; Mrs. Shamim &bull; Mr. Naeem &amp; Mrs. Afsana
+        </p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script>
+    /**
+     * Muzammil & Nazema — Digital Engagement Invitation Controller
+     * Engagement: Saturday, 9 January 2027 at 7:00 PM IST (2027-01-09T19:00:00+05:30)
+     * Nikah: Coming Soon — Insha'Allah
+     */
+    (function () {
+      'use strict';
+
+      const ENGAGEMENT_TIMESTAMP_MS = new Date('2027-01-09T19:00:00+05:30').getTime();
+      const GOOGLE_MAPS_URL = 'https://maps.app.goo.gl/kHuZXNUma9znSRuK6?g_st=ic';
+      const GALLERY_STORAGE_KEY = 'mn_engagement_gallery_2027_v2';
+      const BLESSINGS_STORAGE_KEY = 'mn_engagement_blessings_2027_v2';
+
+      /* =========================================================
+         1. ROYAL OLIVE-GREEN SILK CURTAIN ENTRANCE & HARMONIC CHIME
+         ========================================================= */
+      const curtainOverlay = document.getElementById('curtainOverlay');
+      const openCurtainBtn = document.getElementById('openCurtainBtn');
+      const replayCoverBtn = document.getElementById('replayCoverBtn');
+      const floatingTopBar = document.getElementById('floatingTopBar');
+      const ambientChimeBtn = document.getElementById('ambientChimeBtn');
+      const ambientChimeText = document.getElementById('ambientChimeText');
+
+      let curtainHideTimeout = null;
+      let webAudioCtx = null;
+      let chimeActive = false;
+
+      function triggerHarmonicChime() {
+        try {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          if (!webAudioCtx) {
+            webAudioCtx = new AudioCtx();
+          }
+          if (webAudioCtx.state === 'suspended') {
+            webAudioCtx.resume();
+          }
+
+          const frequencies = [523.25, 659.25, 783.99, 1046.5];
+          const start = webAudioCtx.currentTime;
+
+          frequencies.forEach((freq, i) => {
+            const osc = webAudioCtx.createOscillator();
+            const gain = webAudioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, start + i * 0.14);
+
+            gain.gain.setValueAtTime(0.0001, start + i * 0.14);
+            gain.gain.exponentialRampToValueAtTime(0.04, start + i * 0.14 + 0.04);
+            gain.gain.exponentialRampToValueAtTime(0.0001, start + i * 0.14 + 1.3);
+
+            osc.connect(gain);
+            gain.connect(webAudioCtx.destination);
+            osc.start(start + i * 0.14);
+            osc.stop(start + i * 0.14 + 1.35);
+          });
+        } catch (_) {}
+      }
+
+      function partEntranceCurtains() {
+        clearTimeout(curtainHideTimeout);
+        curtainOverlay.classList.remove('curtains-hidden');
+        curtainOverlay.classList.add('curtains-opened');
+
+        floatingTopBar.classList.remove('opacity-0', 'pointer-events-none');
+        floatingTopBar.classList.add('opacity-100');
+
+        if (chimeActive) {
+          triggerHarmonicChime();
+        }
+
+        if (!isHeartRevealed) {
+          paintGoldFoilCanvas();
+        }
+
+        curtainHideTimeout = setTimeout(() => {
+          curtainOverlay.classList.add('curtains-hidden');
+        }, 1250);
+      }
+
+      function restoreEntranceCurtains() {
+        clearTimeout(curtainHideTimeout);
+        curtainOverlay.classList.remove('curtains-hidden');
+        void curtainOverlay.offsetWidth;
+        curtainOverlay.classList.remove('curtains-opened');
+
+        floatingTopBar.classList.add('opacity-0', 'pointer-events-none');
+        floatingTopBar.classList.remove('opacity-100');
+      }
+
+      openCurtainBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        partEntranceCurtains();
+      });
+
+      curtainOverlay.addEventListener('click', partEntranceCurtains);
+      replayCoverBtn.addEventListener('click', restoreEntranceCurtains);
+
+      ambientChimeBtn.addEventListener('click', () => {
+        chimeActive = !chimeActive;
+        ambientChimeText.textContent = chimeActive ? 'Chime On' : 'Chime Off';
+        if (chimeActive) {
+          triggerHarmonicChime();
+        }
+      });
+
+      /* =========================================================
+         2. HIGH-DPI METALLIC GOLD FOIL HEART SCRATCH CANVAS
+         ========================================================= */
+      const scratchHeartStage = document.getElementById('scratchHeartStage');
+      const scratchCanvas = document.getElementById('scratchCanvas');
+      const scratchCtx = scratchCanvas.getContext('2d', { willReadFrequently: true });
+      const revealDateBtn = document.getElementById('revealDateBtn');
+      const resetScratchBtn = document.getElementById('resetScratchBtn');
+      const scratchInstructionSubtitle = document.getElementById('scratchInstructionSubtitle');
+
+      let stageW = 310;
+      let stageH = 285;
+      let isDrawing = false;
+      let prevPoint = null;
+      let moveSteps = 0;
+      let isHeartRevealed = false;
+
+      function paintGoldFoilCanvas() {
+        if (!scratchCtx) return;
+        const rect = scratchHeartStage.getBoundingClientRect();
+        stageW = Math.max(220, Math.round(rect.width) || 310);
+        stageH = Math.max(200, Math.round(rect.height) || 285);
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+        scratchCanvas.width = Math.round(stageW * dpr);
+        scratchCanvas.height = Math.round(stageH * dpr);
+
+        scratchCtx.save();
+        scratchCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        scratchCtx.globalCompositeOperation = 'source-over';
+        scratchCtx.clearRect(0, 0, stageW, stageH);
+
+        // Multi-stop metallic antique-gold linear & radial sheen
+        const linearGold = scratchCtx.createLinearGradient(0, 0, stageW, stageH);
+        linearGold.addColorStop(0, '#ebd698');
+        linearGold.addColorStop(0.28, '#d4af37');
+        linearGold.addColorStop(0.55, '#f2dfa8');
+        linearGold.addColorStop(0.82, '#b68d40');
+        linearGold.addColorStop(1, '#8c6826');
+        scratchCtx.fillStyle = linearGold;
+        scratchCtx.fillRect(0, 0, stageW, stageH);
+
+        const radialGlow = scratchCtx.createRadialGradient(
+          stageW * 0.5,
+          stageH * 0.42,
+          12,
+          stageW * 0.5,
+          stageH * 0.45,
+          stageW * 0.58
+        );
+        radialGlow.addColorStop(0, 'rgba(255, 253, 248, 0.34)');
+        radialGlow.addColorStop(1, 'rgba(140, 104, 38, 0.14)');
+        scratchCtx.fillStyle = radialGlow;
+        scratchCtx.fillRect(0, 0, stageW, stageH);
+
+        // Subtle diagonal shimmer bands
+        scratchCtx.fillStyle = 'rgba(255, 253, 248, 0.15)';
+        for (let i = -stageH; i < stageW + stageH; i += 18) {
+          scratchCtx.beginPath();
+          scratchCtx.moveTo(i, 0);
+          scratchCtx.lineTo(i + 7, 0);
+          scratchCtx.lineTo(i - 45, stageH);
+          scratchCtx.lineTo(i - 52, stageH);
+          scratchCtx.closePath();
+          scratchCtx.fill();
+        }
+
+        // Inner heart border aligned with exact symmetrical clip-path
+        scratchCtx.save();
+        scratchCtx.scale(stageW, stageH);
+        const innerHeartOutline = new Path2D(
+          'M 0.5,0.895 C 0.17,0.69 0.055,0.475 0.055,0.305 C 0.055,0.165 0.16,0.068 0.285,0.068 C 0.375,0.068 0.45,0.122 0.5,0.195 C 0.55,0.122 0.625,0.068 0.715,0.068 C 0.84,0.068 0.945,0.165 0.945,0.305 C 0.945,0.475 0.83,0.69 0.5,0.895 Z'
+        );
+        scratchCtx.lineWidth = 0.0065;
+        scratchCtx.strokeStyle = 'rgba(255, 253, 248, 0.72)';
+        scratchCtx.stroke(innerHeartOutline);
+        scratchCtx.restore();
+
+        // Centered instructions inside the wide heart belly
+        scratchCtx.fillStyle = '#1c221e';
+        scratchCtx.font = '700 13.5px "Cinzel", "Cormorant Garamond", Georgia, serif';
+        scratchCtx.textAlign = 'center';
+        scratchCtx.textBaseline = 'middle';
+        scratchCtx.fillText('✦  SCRATCH HERE  ✦', stageW / 2, stageH * 0.41);
+
+        scratchCtx.font = '600 10.5px "Plus Jakarta Sans", sans-serif';
+        scratchCtx.fillStyle = 'rgba(28, 34, 30, 0.85)';
+        scratchCtx.fillText('TO REVEAL DATE', stageW / 2, stageH * 0.52);
+        scratchCtx.restore();
+
+        // Set brush mode in CSS coordinate space
+        scratchCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        scratchCtx.globalCompositeOperation = 'destination-out';
+        scratchCtx.lineCap = 'round';
+        scratchCtx.lineJoin = 'round';
+        scratchCtx.lineWidth = 36;
+      }
+
+      function burstGoldenConfetti() {
+        for (let i = 0; i < 24; i++) {
+          const dot = document.createElement('span');
+          dot.className = 'gold-sparkle-particle';
+          const angle = (Math.PI * 2 * i) / 24 + Math.random() * 0.3;
+          const radius = 65 + Math.random() * 80;
+          dot.style.left = '50%';
+          dot.style.top = '50%';
+          dot.style.setProperty('--dx', `${Math.cos(angle) * radius}px`);
+          dot.style.setProperty('--dy', `${Math.sin(angle) * radius}px`);
+          scratchHeartStage.appendChild(dot);
+          setTimeout(() => dot.remove(), 1000);
+        }
+      }
+
+      function revealHeartFoil() {
+        if (isHeartRevealed) return;
+        isHeartRevealed = true;
+        isDrawing = false;
+        prevPoint = null;
+        scratchCanvas.classList.add('foil-cleared');
+        scratchInstructionSubtitle.textContent = 'Save the Date — Saturday, 9 January 2027 at 7:00 PM!';
+        burstGoldenConfetti();
+      }
+
+      function resetHeartFoil() {
+        isHeartRevealed = false;
+        isDrawing = false;
+        prevPoint = null;
+        moveSteps = 0;
+        scratchCanvas.classList.remove('foil-cleared');
+        scratchInstructionSubtitle.textContent = 'Rub across the gold foil heart to unveil our engagement date';
+        paintGoldFoilCanvas();
+      }
+
+      function mapClientToCanvas(clientX, clientY) {
+        const rect = scratchCanvas.getBoundingClientRect();
+        return {
+          x: ((clientX - rect.left) / rect.width) * stageW,
+          y: ((clientY - rect.top) / rect.height) * stageH
+        };
+      }
+
+      // Fast downsampled alpha-clear check (every 8th pixel -> stride 32 in RGBA array)
+      function checkClearedThreshold() {
+        try {
+          const rgba = scratchCtx.getImageData(0, 0, scratchCanvas.width, scratchCanvas.height).data;
+          let transparentPixels = 0;
+          let sampledPixels = 0;
+          for (let i = 3; i < rgba.length; i += 32) {
+            sampledPixels++;
+            if (rgba[i] < 128) transparentPixels++;
+          }
+          if (sampledPixels > 0 && transparentPixels / sampledPixels >= 0.42) {
+            revealHeartFoil();
+          }
+        } catch (_) {}
+      }
+
+      function scratchToPoint(point) {
+        if (isHeartRevealed) return;
+        scratchCtx.beginPath();
+        if (prevPoint) {
+          scratchCtx.moveTo(prevPoint.x, prevPoint.y);
+          scratchCtx.lineTo(point.x, point.y);
+        } else {
+          scratchCtx.moveTo(point.x, point.y);
+          scratchCtx.lineTo(point.x + 0.1, point.y + 0.1);
+        }
+        scratchCtx.stroke();
+        prevPoint = point;
+
+        moveSteps++;
+        if (moveSteps % 5 === 0) {
+          checkClearedThreshold();
+        }
+      }
+
+      scratchCanvas.addEventListener('pointerdown', (e) => {
+        if (isHeartRevealed) return;
+        e.preventDefault();
+        isDrawing = true;
+        prevPoint = null;
+        if (scratchCanvas.setPointerCapture) {
+          try { scratchCanvas.setPointerCapture(e.pointerId); } catch (_) {}
+        }
+        scratchToPoint(mapClientToCanvas(e.clientX, e.clientY));
+      });
+
+      scratchCanvas.addEventListener('pointermove', (e) => {
+        if (!isDrawing || isHeartRevealed) return;
+        e.preventDefault();
+        scratchToPoint(mapClientToCanvas(e.clientX, e.clientY));
+      });
+
+      const stopScratching = () => {
+        if (!isDrawing) return;
+        isDrawing = false;
+        prevPoint = null;
+        checkClearedThreshold();
+      };
+
+      scratchCanvas.addEventListener('pointerup', stopScratching);
+      scratchCanvas.addEventListener('pointercancel', stopScratching);
+
+      scratchCanvas.addEventListener('touchstart', (e) => {
+        if (isHeartRevealed || !e.touches[0]) return;
+        e.preventDefault();
+        isDrawing = true;
+        prevPoint = null;
+        scratchToPoint(mapClientToCanvas(e.touches[0].clientX, e.touches[0].clientY));
+      }, { passive: false });
+
+      scratchCanvas.addEventListener('touchmove', (e) => {
+        if (!isDrawing || isHeartRevealed || !e.touches[0]) return;
+        e.preventDefault();
+        scratchToPoint(mapClientToCanvas(e.touches[0].clientX, e.touches[0].clientY));
+      }, { passive: false });
+
+      scratchCanvas.addEventListener('touchend', stopScratching);
+
+      revealDateBtn.addEventListener('click', revealHeartFoil);
+      resetScratchBtn.addEventListener('click', resetHeartFoil);
+
+      paintGoldFoilCanvas();
+      window.addEventListener('load', () => {
+        if (!isHeartRevealed) paintGoldFoilCanvas();
+      });
+
+      if ('ResizeObserver' in window) {
+        const stageObserver = new ResizeObserver(() => {
+          if (!isHeartRevealed) paintGoldFoilCanvas();
+        });
+        stageObserver.observe(scratchHeartStage);
+      } else {
+        window.addEventListener('resize', () => {
+          if (!isHeartRevealed) paintGoldFoilCanvas();
+        });
+      }
+
+      /* =========================================================
+         3. LIVE COUNTDOWN (9 JAN 2027 • 7 PM IST) & NIKAH STATUS
+         ========================================================= */
+      const tabEngagementBtn = document.getElementById('tabEngagementBtn');
+      const tabNikahBtn = document.getElementById('tabNikahBtn');
+      const countdownCardHeading = document.getElementById('countdown-card-heading');
+      const countdownSubtitlePill = document.getElementById('countdownSubtitlePill');
+      const countdownBoxesGrid = document.getElementById('countdownBoxesGrid');
+      const nikahAnnouncementBox = document.getElementById('nikahAnnouncementBox');
+      const cdDays = document.getElementById('cdDays');
+      const cdHours = document.getElementById('cdHours');
+      const cdMins = document.getElementById('cdMins');
+      const cdSecs = document.getElementById('cdSecs');
+
+      function switchStatusTab(mode) {
+        if (mode === 'nikah') {
+          tabNikahBtn.className =
+            'px-3 py-1.5 rounded-full text-[9.5px] font-semibold uppercase tracking-[0.12em] bg-brightGold text-charcoalInk shadow-xs transition';
+          tabEngagementBtn.className =
+            'px-3 py-1.5 rounded-full text-[9.5px] font-semibold uppercase tracking-[0.12em] text-cardPaper/85 hover:text-white transition';
+          countdownCardHeading.textContent = 'Nikah & Walima';
+          countdownSubtitlePill.textContent = "Nikah Date Coming Soon — Insha'Allah";
+          countdownBoxesGrid.classList.add('hidden');
+          nikahAnnouncementBox.classList.remove('hidden');
+        } else {
+          tabEngagementBtn.className =
+            'px-3 py-1.5 rounded-full text-[9.5px] font-semibold uppercase tracking-[0.12em] bg-brightGold text-charcoalInk shadow-xs transition';
+          tabNikahBtn.className =
+            'px-3 py-1.5 rounded-full text-[9.5px] font-semibold uppercase tracking-[0.12em] text-cardPaper/85 hover:text-white transition';
+          countdownCardHeading.textContent = 'Counting Down to Engagement';
+          countdownSubtitlePill.textContent = 'Saturday, 9 January 2027 • 7:00 PM IST';
+          nikahAnnouncementBox.classList.add('hidden');
+          countdownBoxesGrid.classList.remove('hidden');
+        }
+      }
+
+      function updateLiveCountdown() {
+        const remainingMs = Math.max(0, ENGAGEMENT_TIMESTAMP_MS - Date.now());
+        const totalSeconds = Math.floor(remainingMs / 1000);
+        const days = Math.floor(totalSeconds / 86400);
+        const hours = Math.floor((totalSeconds % 86400) / 3600);
+        const mins = Math.floor((totalSeconds % 3600) / 60);
+        const secs = totalSeconds % 60;
+
+        cdDays.textContent = String(days).padStart(2, '0');
+        cdHours.textContent = String(hours).padStart(2, '0');
+        cdMins.textContent = String(mins).padStart(2, '0');
+        cdSecs.textContent = String(secs).padStart(2, '0');
+      }
+
+      tabEngagementBtn.addEventListener('click', () => switchStatusTab('engagement'));
+      tabNikahBtn.addEventListener('click', () => switchStatusTab('nikah'));
+
+      updateLiveCountdown();
+      setInterval(updateLiveCountdown, 1000);
+
+      /* =========================================================
+         4. CALENDAR (.ICS) EXPORT FOR 9 JAN 2027 (7:00 PM - 11:00 PM IST)
+         ========================================================= */
+      const downloadIcsBtn = document.getElementById('downloadIcsBtn');
+      const icsSavedBanner = document.getElementById('icsSavedBanner');
+
+      downloadIcsBtn.addEventListener('click', () => {
+        const icsPayload = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Muzammil & Nazema Engagement//EN',
+          'CALSCALE:GREGORIAN',
+          'BEGIN:VEVENT',
+          'UID:muzammil-nazema-engagement-20270109-1900@invitation',
+          'DTSTAMP:20261202T173000Z',
+          'DTSTART:20270109T133000Z',
+          'DTEND:20270109T173000Z',
+          'SUMMARY:Muzammil & Nazema — Engagement Ceremony (7:00 PM)',
+          `LOCATION:${GOOGLE_MAPS_URL}`,
+          'DESCRIPTION:Engagement Ceremony of Muzammil (Son of Mr. Mukhtar & Mrs. Shamim) and Nazema (Daughter of Mr. Naeem & Mrs. Afsana). 7:00 PM Welcome & Dua, 7:45 PM Ring Exchange Ceremony, 8:30 PM Family Portraits & Celebration, 9:15 PM Dinner Feast. Nikah Date Coming Soon, Insha\'Allah.',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        try {
+          const blob = new Blob([icsPayload], { type: 'text/calendar;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement('a');
+          link.href = url;
+          link.download = 'Muzammil-Nazema-Engagement-9Jan2027.ics';
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          URL.revokeObjectURL(url);
+        } catch (_) {}
+
+        icsSavedBanner.textContent = 'Calendar invite (.ics) saved for Saturday, 9 January 2027 (7:00 PM – 11:00 PM IST)!';
+        icsSavedBanner.classList.remove('hidden');
+        setTimeout(() => icsSavedBanner.classList.add('hidden'), 3600);
+      });
+
+      /* =========================================================
+         5. SWIPEABLE COUPLE GALLERY & INSTANT PHOTO SWAPPER
+         ========================================================= */
+      function getDefaultEditorialIllustrations() {
+        return [
+          {
+            title: 'The Promise',
+            caption: 'Golden arches & crescent moon crest',
+            isCustom: false,
+            svg: `
+              <svg viewBox="0 0 400 260" class="w-full h-60 block" role="img" aria-label="The Promise illustration">
+                <defs>
+                  <linearGradient id="illGrad1" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1e3528"/>
+                    <stop offset="100%" stop-color="#112018"/>
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="260" fill="url(#illGrad1)"/>
+                <path d="M 110,245 V 125 A 90,90 0 0,1 290,125 V 245" fill="none" stroke="#d4af37" stroke-width="2"/>
+                <path d="M 122,245 V 128 A 78,78 0 0,1 278,128 V 245" fill="none" stroke="#ebd698" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 4"/>
+                <path d="M 208,58 A 24,24 0 1,0 226,95 A 19,19 0 1,1 208,58 Z" fill="#ebd698"/>
+                <circle cx="228" cy="68" r="2.2" fill="#fffdf8"/>
+                <path d="M 140,210 C 165,175 185,155 200,130 C 215,155 235,175 260,210" fill="none" stroke="#b68d40" stroke-width="1.3"/>
+                <text x="200" y="185" text-anchor="middle" fill="#fffdf8" font-family="Great Vibes, Georgia, serif" font-size="34">M &amp; N</text>
+                <text x="200" y="212" text-anchor="middle" fill="#ebd698" font-family="Cinzel, serif" font-size="9.5" letter-spacing="4">THE PROMISE</text>
+              </svg>`
+          },
+          {
+            title: 'Two Families United',
+            caption: 'Heritage lanterns & botanical border',
+            isCustom: false,
+            svg: `
+              <svg viewBox="0 0 400 260" class="w-full h-60 block" role="img" aria-label="Two Families United illustration">
+                <rect width="400" height="260" fill="#f4efe4"/>
+                <rect x="14" y="14" width="372" height="232" rx="14" fill="none" stroke="#b68d40" stroke-width="1.5"/>
+                <line x1="145" y1="14" x2="145" y2="68" stroke="#8c6826" stroke-width="1.3"/>
+                <polygon points="145,68 156,84 152,112 138,112 134,84" fill="#1e3528" stroke="#d4af37" stroke-width="1.4"/>
+                <circle cx="145" cy="96" r="4" fill="#ebd698"/>
+                <line x1="255" y1="14" x2="255" y2="68" stroke="#8c6826" stroke-width="1.3"/>
+                <polygon points="255,68 266,84 262,112 248,112 244,84" fill="#1e3528" stroke="#d4af37" stroke-width="1.4"/>
+                <circle cx="255" cy="96" r="4" fill="#ebd698"/>
+                <text x="200" y="152" text-anchor="middle" fill="#1c221e" font-family="Cormorant Garamond, Georgia, serif" font-size="22" font-weight="700">Two Families, One Blessing</text>
+                <text x="200" y="178" text-anchor="middle" fill="#55635a" font-family="Cinzel, serif" font-size="9.5" letter-spacing="2">MUKHTAR &amp; NAEEM FAMILIES</text>
+                <path d="M 135,198 H 265" stroke="#b68d40" stroke-width="1.2"/>
+              </svg>`
+          },
+          {
+            title: 'Rings of Forever',
+            caption: 'Interlocking diamond & gold rings on forest olive',
+            isCustom: false,
+            svg: `
+              <svg viewBox="0 0 400 260" class="w-full h-60 block" role="img" aria-label="Rings of Forever illustration">
+                <rect width="400" height="260" fill="#1e3528"/>
+                <circle cx="200" cy="122" r="78" fill="none" stroke="#d4af37" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3"/>
+                <circle cx="182" cy="122" r="28" fill="none" stroke="#ebd698" stroke-width="3.2"/>
+                <circle cx="218" cy="122" r="28" fill="none" stroke="#d4af37" stroke-width="3.2"/>
+                <polygon points="218,82 227,92 218,100 209,92" fill="#fffdf8" stroke="#ebd698" stroke-width="1.5"/>
+                <text x="200" y="188" text-anchor="middle" fill="#fffdf8" font-family="Cormorant Garamond, Georgia, serif" font-size="23" font-style="italic">Rings of Forever</text>
+                <text x="200" y="210" text-anchor="middle" fill="#ebd698" font-family="Cinzel, serif" font-size="9.5" letter-spacing="3.5">9 JANUARY 2027</text>
+              </svg>`
+          },
+          {
+            title: 'Written in the Stars',
+            caption: 'Starlit calligraphy medallion',
+            isCustom: false,
+            svg: `
+              <svg viewBox="0 0 400 260" class="w-full h-60 block" role="img" aria-label="Written in the Stars illustration">
+                <rect width="400" height="260" fill="#fbf8f1"/>
+                <circle cx="200" cy="118" r="76" fill="#1e3528" stroke="#d4af37" stroke-width="2.5"/>
+                <circle cx="200" cy="118" r="68" fill="none" stroke="#ebd698" stroke-opacity="0.5" stroke-width="1"/>
+                <circle cx="165" cy="82" r="1.8" fill="#fffdf8"/>
+                <circle cx="236" cy="86" r="1.8" fill="#fffdf8"/>
+                <circle cx="200" cy="70" r="2.2" fill="#ebd698"/>
+                <text x="200" y="124" text-anchor="middle" fill="#fffdf8" font-family="Great Vibes, Georgia, serif" font-size="30">Muzammil &amp; Nazema</text>
+                <text x="200" y="222" text-anchor="middle" fill="#8c6826" font-family="Cinzel, serif" font-size="9.5" font-weight="700" letter-spacing="3.5">WRITTEN IN THE STARS</text>
+              </svg>`
+          }
+        ];
+      }
+
+      let slidesData = getDefaultEditorialIllustrations();
+      let activeSlideIndex = 0;
+      let targetReplaceIndex = null;
+
+      const galleryViewport = document.getElementById('galleryViewport');
+      const galleryTrack = document.getElementById('galleryTrack');
+      const galleryPrevBtn = document.getElementById('galleryPrevBtn');
+      const galleryNextBtn = document.getElementById('galleryNextBtn');
+      const galleryDotsRow = document.getElementById('galleryDotsRow');
+      const galleryCounterBadge = document.getElementById('galleryCounterBadge');
+      const bulkPhotoInput = document.getElementById('bulkPhotoInput');
+      const singleSlideInput = document.getElementById('singleSlideInput');
+      const restoreDefaultArtBtn = document.getElementById('restoreDefaultArtBtn');
+      const galleryFeedbackText = document.getElementById('galleryFeedbackText');
+
+      function hydrateGalleryFromStorage() {
+        try {
+          const stored = localStorage.getItem(GALLERY_STORAGE_KEY);
+          if (!stored) return;
+          const parsed = JSON.parse(stored);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            slidesData = parsed;
+            restoreDefaultArtBtn.classList.remove('hidden');
+          }
+        } catch (_) {}
+      }
+
+      function persistGalleryToStorage() {
+        try {
+          localStorage.setItem(GALLERY_STORAGE_KEY, JSON.stringify(slidesData));
+        } catch (_) {
+          galleryFeedbackText.textContent = 'Photos loaded for this session (browser storage full).';
+          galleryFeedbackText.classList.remove('hidden');
+        }
+      }
+
+      function compressImageFile(file) {
+        return new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = (event) => {
+            const img = new Image();
+            img.onload = () => {
+              const MAX_WIDTH = 960;
+              let w = img.width;
+              let h = img.height;
+              if (w > MAX_WIDTH) {
+                h = Math.round((h * MAX_WIDTH) / w);
+                w = MAX_WIDTH;
+              }
+              const offscreen = document.createElement('canvas');
+              offscreen.width = w;
+              offscreen.height = h;
+              const ctx = offscreen.getContext('2d');
+              ctx.drawImage(img, 0, 0, w, h);
+              resolve(offscreen.toDataURL('image/jpeg', 0.84));
+            };
+            img.onerror = reject;
+            img.src = event.target.result;
+          };
+          reader.onerror = reject;
+          reader.readAsDataURL(file);
+        });
+      }
+
+      function syncCarouselTransform() {
+        galleryTrack.style.transform = `translateX(-${activeSlideIndex * 100}%)`;
+        galleryCounterBadge.textContent = `${activeSlideIndex + 1} / ${slidesData.length}`;
+
+        const dots = galleryDotsRow.querySelectorAll('button');
+        dots.forEach((dot, idx) => {
+          if (idx === activeSlideIndex) {
+            dot.className = 'w-5 h-2 rounded-full bg-forestOlive transition-all';
+          } else {
+            dot.className = 'w-2 h-2 rounded-full bg-antiqueGold/45 hover:bg-antiqueGold transition-all';
+          }
+        });
+      }
+
+      function renderGalleryUI() {
+        galleryTrack.innerHTML = '';
+        galleryDotsRow.innerHTML = '';
+
+        slidesData.forEach((slide, idx) => {
+          const item = document.createElement('div');
+          item.className = 'min-w-full flex flex-col bg-cardPaper';
+
+          const visualBox = document.createElement('div');
+          visualBox.className = 'relative w-full h-60 overflow-hidden bg-warmIvory';
+
+          if (slide.isCustom && slide.dataUrl) {
+            const photo = document.createElement('img');
+            photo.src = slide.dataUrl;
+            photo.alt = slide.title || `Couple photo ${idx + 1}`;
+            photo.className = 'w-full h-60 object-cover block';
+            visualBox.appendChild(photo);
+          } else {
+            visualBox.innerHTML = slide.svg;
+          }
+
+          const captionBar = document.createElement('div');
+          captionBar.className = 'px-3.5 py-2.5 bg-cardPaper border-t border-antiqueGold/30 flex items-center justify-between gap-2';
+
+          const metaCol = document.createElement('div');
+          metaCol.className = 'text-left min-w-0';
+
+          const titleEl = document.createElement('p');
+          titleEl.className = 'font-serif text-lg font-bold text-charcoalInk truncate';
+          titleEl.textContent = slide.title || `Memory ${idx + 1}`;
+
+          const subEl = document.createElement('p');
+          subEl.className = 'text-[11px] text-mutedSage truncate';
+          subEl.textContent = slide.caption || 'Muzammil & Nazema • 9 January 2027';
+
+          metaCol.appendChild(titleEl);
+          metaCol.appendChild(subEl);
+
+          const singleReplaceBtn = document.createElement('button');
+          singleReplaceBtn.type = 'button';
+          singleReplaceBtn.className =
+            'shrink-0 px-2.5 py-1.5 rounded-full bg-warmIvory text-forestOlive border border-antiqueGold/65 text-[9.5px] font-semibold uppercase tracking-wider hover:bg-white active:scale-95 transition';
+          singleReplaceBtn.textContent = 'Replace This Slide';
+          singleReplaceBtn.addEventListener('click', () => {
+            targetReplaceIndex = idx;
+            singleSlideInput.value = '';
+            singleSlideInput.click();
+          });
+
+          captionBar.appendChild(metaCol);
+          captionBar.appendChild(singleReplaceBtn);
+
+          item.appendChild(visualBox);
+          item.appendChild(captionBar);
+          galleryTrack.appendChild(item);
+
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.setAttribute('aria-label', `Slide ${idx + 1}`);
+          dot.addEventListener('click', () => {
+            activeSlideIndex = idx;
+            syncCarouselTransform();
+          });
+          galleryDotsRow.appendChild(dot);
+        });
+
+        if (activeSlideIndex >= slidesData.length) {
+          activeSlideIndex = 0;
+        }
+        syncCarouselTransform();
+      }
+
+      galleryPrevBtn.addEventListener('click', () => {
+        activeSlideIndex = (activeSlideIndex - 1 + slidesData.length) % slidesData.length;
+        syncCarouselTransform();
+      });
+
+      galleryNextBtn.addEventListener('click', () => {
+        activeSlideIndex = (activeSlideIndex + 1) % slidesData.length;
+        syncCarouselTransform();
+      });
+
+      // Touch swipe with vertical scroll locking
+      let swipeStartX = 0;
+      let swipeStartY = 0;
+      let swipeDeltaX = 0;
+      let lockHorizontal = null;
+
+      galleryViewport.addEventListener('touchstart', (e) => {
+        if (!e.touches[0]) return;
+        swipeStartX = e.touches[0].clientX;
+        swipeStartY = e.touches[0].clientY;
+        swipeDeltaX = 0;
+        lockHorizontal = null;
+      }, { passive: true });
+
+      galleryViewport.addEventListener('touchmove', (e) => {
+        if (!e.touches[0]) return;
+        const dx = e.touches[0].clientX - swipeStartX;
+        const dy = e.touches[0].clientY - swipeStartY;
+
+        if (lockHorizontal === null && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) {
+          lockHorizontal = Math.abs(dx) > Math.abs(dy);
+        }
+
+        if (lockHorizontal) {
+          e.preventDefault();
+          swipeDeltaX = dx;
+        }
+      }, { passive: false });
+
+      galleryViewport.addEventListener('touchend', () => {
+        if (lockHorizontal && Math.abs(swipeDeltaX) > 40) {
+          if (swipeDeltaX < 0) {
+            activeSlideIndex = (activeSlideIndex + 1) % slidesData.length;
+          } else {
+            activeSlideIndex = (activeSlideIndex - 1 + slidesData.length) % slidesData.length;
+          }
+          syncCarouselTransform();
+        }
+        lockHorizontal = null;
+        swipeDeltaX = 0;
+      });
+
+      bulkPhotoInput.addEventListener('change', async (e) => {
+        const selectedFiles = Array.from(e.target.files || []).slice(0, 6);
+        if (!selectedFiles.length) return;
+
+        galleryFeedbackText.textContent = 'Compressing and preparing your photos...';
+        galleryFeedbackText.classList.remove('hidden');
+
+        try {
+          const compressedUrls = await Promise.all(selectedFiles.map(compressImageFile));
+          slidesData = compressedUrls.map((dataUrl, i) => ({
+            title: `Engagement Moment ${i + 1}`,
+            caption: 'Muzammil & Nazema • 9 January 2027',
+            isCustom: true,
+            dataUrl
+          }));
+          activeSlideIndex = 0;
+          persistGalleryToStorage();
+          renderGalleryUI();
+          restoreDefaultArtBtn.classList.remove('hidden');
+          galleryFeedbackText.textContent = `${compressedUrls.length} custom photo${compressedUrls.length > 1 ? 's' : ''} saved to gallery!`;
+        } catch (_) {
+          galleryFeedbackText.textContent = 'Unable to process selected image file.';
+        }
+        bulkPhotoInput.value = '';
+      });
+
+      singleSlideInput.addEventListener('change', async (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file || targetReplaceIndex === null) return;
+
+        try {
+          const dataUrl = await compressImageFile(file);
+          slidesData[targetReplaceIndex] = {
+            title: slidesData[targetReplaceIndex].title || `Engagement Moment ${targetReplaceIndex + 1}`,
+            caption: 'Muzammil & Nazema • 9 January 2027',
+            isCustom: true,
+            dataUrl
+          };
+          persistGalleryToStorage();
+          renderGalleryUI();
+          restoreDefaultArtBtn.classList.remove('hidden');
+          galleryFeedbackText.textContent = `Slide ${targetReplaceIndex + 1} updated!`;
+          galleryFeedbackText.classList.remove('hidden');
+        } catch (_) {}
+        targetReplaceIndex = null;
+      });
+
+      restoreDefaultArtBtn.addEventListener('click', () => {
+        try { localStorage.removeItem(GALLERY_STORAGE_KEY); } catch (_) {}
+        slidesData = getDefaultEditorialIllustrations();
+        activeSlideIndex = 0;
+        renderGalleryUI();
+        restoreDefaultArtBtn.classList.add('hidden');
+        galleryFeedbackText.textContent = 'Default editorial illustrations restored.';
+        galleryFeedbackText.classList.remove('hidden');
+      });
+
+      hydrateGalleryFromStorage();
+      renderGalleryUI();
+
+      /* =========================================================
+         6. COPY GOOGLE MAPS LINK WITH VISUAL CONFIRMATION TOAST
+         ========================================================= */
+      const copyMapsLinkBtn = document.getElementById('copyMapsLinkBtn');
+      const copyLinkToast = document.getElementById('copyLinkToast');
+
+      copyMapsLinkBtn.addEventListener('click', () => {
+        const helperTextarea = document.createElement('textarea');
+        helperTextarea.value = GOOGLE_MAPS_URL;
+        helperTextarea.setAttribute('readonly', '');
+        helperTextarea.style.position = 'fixed';
+        helperTextarea.style.opacity = '0';
+        document.body.appendChild(helperTextarea);
+        helperTextarea.select();
+        try { document.execCommand('copy'); } catch (_) {}
+        document.body.removeChild(helperTextarea);
+
+        copyLinkToast.classList.remove('hidden');
+        setTimeout(() => copyLinkToast.classList.add('hidden'), 3200);
+      });
+
+      /* =========================================================
+         7. RSVP & FAMILY AND FRIENDS BLESSINGS WALL
+         ========================================================= */
+      const INITIAL_FAMILY_BLESSINGS = [
+        {
+          name: 'Mr. Mukhtar & Mrs. Shamim',
+          attendance: 'Joyfully Attending',
+          guests: "Groom's Parents",
+          message: 'May Allah bless Muzammil & Nazema with abundant barakah, love, and a lifetime of peaceful companionship.'
+        },
+        {
+          name: 'Mr. Naeem & Mrs. Afsana',
+          attendance: 'Joyfully Attending',
+          guests: "Bride's Parents",
+          message: 'Praying for endless happiness, mutual respect, and every blessing as you begin this cherished journey together.'
+        },
+        {
+          name: 'Zaid & Family',
+          attendance: 'Joyfully Attending',
+          guests: '4 Guests',
+          message: 'Heartiest congratulations to Muzammil & Nazema! Excited to celebrate with you on 9 January 2027.'
+        }
+      ];
+
+      let blessingsRecords = [];
+      const rsvpBlessingsForm = document.getElementById('rsvpBlessingsForm');
+      const rsvpSubmittedToast = document.getElementById('rsvpSubmittedToast');
+      const blessingsWallContainer = document.getElementById('blessingsWallContainer');
+      const blessingsCountLabel = document.getElementById('blessingsCountLabel');
+
+      function loadBlessingsRecords() {
+        try {
+          const raw = localStorage.getItem(BLESSINGS_STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed) && parsed.length > 0) {
+              blessingsRecords = parsed;
+              return;
+            }
+          }
+        } catch (_) {}
+        blessingsRecords = [...INITIAL_FAMILY_BLESSINGS];
+      }
+
+      function saveBlessingsRecords() {
+        try {
+          localStorage.setItem(BLESSINGS_STORAGE_KEY, JSON.stringify(blessingsRecords));
+        } catch (_) {}
+      }
+
+      function renderBlessingsWall() {
+        blessingsWallContainer.innerHTML = '';
+        blessingsCountLabel.textContent = `${blessingsRecords.length} Blessing${blessingsRecords.length === 1 ? '' : 's'}`;
+
+        blessingsRecords.forEach((entry) => {
+          const card = document.createElement('div');
+          card.className = 'rounded-2xl bg-warmIvory border border-antiqueGold/40 p-3.5 text-left';
+
+          const headerRow = document.createElement('div');
+          headerRow.className = 'flex flex-wrap items-center justify-between gap-1.5 mb-1';
+
+          const nameEl = document.createElement('p');
+          nameEl.className = 'font-serif text-lg font-bold text-charcoalInk';
+          nameEl.textContent = entry.name;
+
+          const badgeEl = document.createElement('span');
+          badgeEl.className = 'px-2.5 py-0.5 rounded-full bg-cardPaper border border-antiqueGold/55 text-[9px] font-bold uppercase tracking-wider text-bronzeGold';
+          badgeEl.textContent = `${entry.attendance} • ${entry.guests}`;
+
+          headerRow.appendChild(nameEl);
+          headerRow.appendChild(badgeEl);
+
+          const msgEl = document.createElement('p');
+          msgEl.className = 'text-xs text-mutedSage leading-relaxed';
+          msgEl.textContent = `“${entry.message}”`;
+
+          card.appendChild(headerRow);
+          card.appendChild(msgEl);
+          blessingsWallContainer.appendChild(card);
+        });
+      }
+
+      rsvpBlessingsForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('rsvpGuestName').value.trim();
+        const attendance = document.getElementById('rsvpAttendanceSelect').value;
+        const guests = document.getElementById('rsvpGuestCount').value;
+        const message = document.getElementById('rsvpDuaMessage').value.trim();
+        if (!name || !message) return;
+
+        blessingsRecords.unshift({ name, attendance, guests, message });
+        saveBlessingsRecords();
+        renderBlessingsWall();
+
+        rsvpSubmittedToast.textContent = `JazakAllah Khair, ${name}! Your RSVP and blessing have been added.`;
+        rsvpSubmittedToast.classList.remove('hidden');
+        rsvpBlessingsForm.reset();
+        setTimeout(() => rsvpSubmittedToast.classList.add('hidden'), 4000);
+      });
+
+      loadBlessingsRecords();
+      renderBlessingsWall();
+    })();
+  </script>
+</body>
+</html>
